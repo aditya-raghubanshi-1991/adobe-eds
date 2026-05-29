@@ -25,3 +25,30 @@
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
+
+.accordion-wrapper .accordion > div {
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Header */
+.accordion-wrapper .accordion > div > div:first-child {
+    padding: 12px 16px;
+    cursor: pointer;
+    background: #f5f5f5;
+    font-weight: bold;
+}
+
+/* Content */
+.accordion-wrapper .accordion > div > div:last-child {
+    padding: 12px 16px;
+    display: none; /* hidden by default */
+    background: #fff;
+}
+
+/* Active state */
+.accordion-wrapper .accordion > div.active > div:last-child {
+    display: block;
+}
